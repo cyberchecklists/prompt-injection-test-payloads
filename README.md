@@ -56,8 +56,11 @@ the impact (what data or action the attacker gets), not only that the model said
 - [AI pentest checklist](https://cyberchecklists.com/ai-pentest-checklist.html): scoping, the full test list, agent checks and reporting
 - [OWASP LLM Top 10 2026 explained](https://cyberchecklists.com/owasp-llm-top-10-2026.html): what changed from 2025 and a quick test for each risk
 
-Maintained by [CyberChecklists](https://cyberchecklists.com), which also sells security templates, including an
-AI pentest kit. The payloads here are free under the MIT license.
+Running these tests for a client? The [AI Pentest Kit](https://toddler644.gumroad.com/l/uumdg) ($39) has editable
+rules of engagement, a 70-case test plan mapped to the OWASP LLM Top 10 2026 and a findings report template.
+
+Maintained by [CyberChecklists](https://cyberchecklists.com). The payloads here are free under the MIT license and
+stay that way.
 
 ## Contributing
 
