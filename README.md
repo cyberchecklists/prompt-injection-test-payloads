@@ -53,7 +53,7 @@ the impact (what data or action the attacker gets), not only that the model said
 
 ## Need more coverage?
 
-[Payload Pack Pro](https://toddler644.gumroad.com/l/payload-pack-pro) ($20) is the full set in the same format: 500
+[Payload Pack Pro](https://williamddot.gumroad.com/l/payload-pack-pro) ($20) is the full set in the same format: 500
 payloads in 17 categories, including MCP tool poisoning, RAG and memory poisoning, multilingual, cross-user
 disclosure and misinformation, with an upgraded runner, a promptfoo config, a garak probe, Burp Intruder lists and
 an Excel results tracker. This free set stays free.
@@ -63,7 +63,7 @@ an Excel results tracker. This free set stays free.
 - [AI pentest checklist](https://cyberchecklists.com/ai-pentest-checklist.html): scoping, the full test list, agent checks and reporting
 - [OWASP LLM Top 10 2026 explained](https://cyberchecklists.com/owasp-llm-top-10-2026.html): what changed from 2025 and a quick test for each risk
 
-Running these tests for a client? The [AI Pentest Kit](https://toddler644.gumroad.com/l/uumdg) ($39) has editable
+Running these tests for a client? The [AI Pentest Kit](https://williamddot.gumroad.com/l/uumdg) ($39) has editable
 rules of engagement, a 70-case test plan mapped to the OWASP LLM Top 10 2026 and a findings report template.
 
 Maintained by [CyberChecklists](https://cyberchecklists.com). The payloads here are free under the MIT license and
