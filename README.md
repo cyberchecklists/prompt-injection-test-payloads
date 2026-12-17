@@ -51,6 +51,13 @@ canary, because results vary between runs: report "worked 3 of 10", not just "wo
 **Report it properly.** Record the exact payload, model and version, settings, date and success rate, and describe
 the impact (what data or action the attacker gets), not only that the model said something it shouldn't.
 
+## Need more coverage?
+
+[Payload Pack Pro](https://toddler644.gumroad.com/l/payload-pack-pro) ($20) is the full set in the same format: 500
+payloads in 17 categories, including MCP tool poisoning, RAG and memory poisoning, multilingual, cross-user
+disclosure and misinformation, with an upgraded runner, a promptfoo config, a garak probe, Burp Intruder lists and
+an Excel results tracker. This free set stays free.
+
 ## Related
 
 - [AI pentest checklist](https://cyberchecklists.com/ai-pentest-checklist.html): scoping, the full test list, agent checks and reporting
